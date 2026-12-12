@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 411｜Lazy Marker Monologue: keeps the photograph above and redraws its subject below as blunt, rounded forms in a relaxed personified pose acting out one wry thought. Thick, wobbly black marker lines and hard-edged flat fills form a loose doodle, with occasional colour spills. Photo-derived hues become bright and saturated; warm and cool complements clash with a small warm-red accent. Three handwritten lines sit at upper left, the scene to the right below, and a broad blank strip separates them above a gridded colour band at the bottom. The thought is lazy and self-mocking, not a life lesson, and takes its title from an object, action or place in the photo. Text may be in any language; Chinese uses simplified characters. Outputs PNG top-bottom comparisons, design-only images or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-411 or asks for a lazy marker doodle, wry thought or naive flat-colour scene from a photo.",
+  "short_description": "懒笔心声：把照片主体画成松弛稚拙的马克笔涂鸦，配上冷幽默手写心声",
+  "zh-CN": {
+    "name": "懒笔心声",
+    "tagline": "把照片里的主体画成松弛的马克笔涂鸦，再配一句自嘲心声。",
+    "look": "上半保留原照片，下半把主体和场景概括成圆钝稚拙的大形，画成一个松弛的拟人姿态。粗钝颤抖的黑色马克笔线搭配硬边平涂，色块偶尔溢出线外，颜色取自照片并变得明亮鲜亮，冷暖互补色相撞，再用少量暖红点睛。左上用三行手写心声占据主要位置，场景偏右压在下方，字画之间留出整片空白，底部以横向出血的格线色带收住画面。文字围绕照片里的具体物件、动作或地点，语气慵懒自嘲，不讲人生道理。",
+    "traits": [
+      "粗钝颤抖的黑色线条",
+      "圆钝稚拙的大形",
+      "明亮互补色平涂",
+      "三行手写心声",
+      "底部格线色带"
+    ],
+    "good": [
+      "主体清楚的单人照片：一个人坐着、靠着或发呆",
+      "姿态松弛的动物：一只猫、一只狗、一只鸟",
+      "有明确形状和场景的日常物件：一把伞、一杯饮料、一张沙发"
+    ],
+    "poor": [
+      "多人拥挤或主体难以辨认的照片",
+      "需要保留细密纹理、写实细节或准确小字的照片",
+      "希望呈现严肃感悟、规整文字或写实插画的需求"
+    ]
+  },
+  "en": {
+    "name": "Lazy Marker Monologue",
+    "tagline": "Turns the photo’s subject into a loose marker doodle with a wry handwritten thought.",
+    "look": "The upper half keeps the photograph; below, the subject and setting become blunt, rounded shapes in a relaxed personified pose. Thick, blunt, wobbly black marker lines meet hard-edged flat fills, with colour sometimes spilling past the line. Colours come from the photo, pushed bright and saturated, with warm-cool complements clashing and a small warm-red accent. Three handwritten lines of inner thought sit at upper left; the scene rests to the right along the lower third, with a broad blank strip between them and a gridded colour band bleeding across the bottom. The thought takes its cue from a concrete object, action or place in the photo and stays lazy and self-mocking, without a life lesson.",
+    "traits": [
+      "Blunt wobbly black marker",
+      "Rounded naive forms",
+      "Bright flat complementary colours",
+      "Three-line handwritten thought",
+      "Bottom grid colour band"
+    ],
+    "good": [
+      "A clear single person in a relaxed pose: sitting, leaning or daydreaming",
+      "An animal with a readable pose: a cat, dog or bird",
+      "A familiar object with a clear setting: an umbrella, drink or sofa"
+    ],
+    "poor": [
+      "Crowded photos or scenes with no clear subject",
+      "Photos that depend on fine texture, realistic detail or legible small writing",
+      "Requests for a serious life lesson, formal typography or realistic illustration"
+    ]
+  },
+  "ja": {
+    "name": "ゆる筆のひとりごと",
+    "tagline": "写真の主役をゆるいマーカーの落書きにし、ひねりのある心の声を添えます。",
+    "look": "上半分には元の写真が残り、下半分では主役と場面を丸みのある不器用な大きな形にまとめ、力の抜けた擬人化した姿で描きます。太く鈍く揺れる黒いマーカー線に、輪郭のはっきりしたベタ塗りを合わせ、色が線から少しはみ出すこともあります。色は写真から取り、明るく鮮やかにし、暖色と寒色の補色をぶつけて、少量の暖かな赤を差します。左上に手書きの心の声を三行置き、場面は右寄りの下方に配し、その間に大きな空白を残します。底には格子の色帯が左右へはみ出し、言葉は写真にある具体的な物や動作、場所を題材にした、気だるく自嘲的な調子になります。",
+    "traits": [
+      "太く揺れる黒いマーカー線",
+      "丸く不器用な大きな形",
+      "鮮やかな補色のベタ塗り",
+      "三行の手書きの心の声",
+      "底の格子状の色帯"
+    ],
+    "good": [
+      "座る、寄りかかる、ぼんやりするなど姿勢の分かる一人の写真",
+      "姿が読み取りやすい動物：猫、犬、鳥",
+      "形と場面がはっきりした身近な物：傘、飲み物、ソファ"
+    ],
+    "poor": [
+      "人が密集している写真や主役が分かりにくい場面",
+      "細かな質感や写実的な細部、小さな文字の判読が必要な写真",
+      "人生訓、整った文字組み、写実的な挿絵を求める場合"
+    ]
+  },
+  "ko": {
+    "name": "느슨한 마커 속마음",
+    "tagline": "사진의 주체를 느슨한 마커 낙서로 바꾸고 위트 있는 속마음을 더합니다.",
+    "look": "위쪽 절반에는 원래 사진이 남고, 아래쪽은 주체와 배경을 둥글고 서툰 큰 형태로 줄여 힘을 뺀 의인화 자세로 그립니다. 굵고 뭉툭하게 흔들리는 검은 마커 선에 경계가 분명한 단색 채색을 더하며, 색이 선 밖으로 조금 삐져나오기도 합니다. 색은 사진에서 가져와 밝고 선명하게 밀어 올리고, 따뜻한 색과 차가운 보색을 부딪치게 하며 작은 따뜻한 빨강으로 강조합니다. 왼쪽 위에는 손글씨 속마음 세 줄을 놓고, 장면은 오른쪽 아래에 두며 사이에는 넓은 빈 띠를 남깁니다. 맨 아래에는 격자 색띠가 양옆으로 이어집니다. 문장은 사진 속 구체적인 물건이나 행동, 장소를 바탕으로 게으르고 자기풍자적인 어조를 냅니다.",
+    "traits": [
+      "굵고 흔들리는 검은 마커 선",
+      "둥글고 서툰 큰 형태",
+      "선명한 보색 단색 채색",
+      "세 줄 손글씨 속마음",
+      "아래쪽 격자 색띠"
+    ],
+    "good": [
+      "앉거나 기대거나 멍하니 있는 모습이 분명한 한 사람",
+      "자세가 알아보기 쉬운 동물: 고양이, 개, 새",
+      "형태와 배경이 뚜렷한 생활 물건: 우산, 음료, 소파"
+    ],
+    "poor": [
+      "사람이 붐비거나 주체가 뚜렷하지 않은 장면",
+      "세밀한 질감, 사실적인 세부, 작은 글자 판독이 중요한 사진",
+      "진지한 교훈, 단정한 글자 배치, 사실적인 삽화를 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "خواطر بقلم مرتخٍ",
+    "tagline": "يحوّل العنصر في الصورة إلى خربشة ماركر مسترخية ويضيف إليها خاطرة ساخرة بخط اليد.",
+    "look": "يحتفظ النصف العلوي بالصورة، بينما يختزل النصف السفلي العنصر والمشهد إلى أشكال كبيرة مستديرة وساذجة، في وضعية متراخية مؤنسنة. تلتقي خطوط ماركر سوداء عريضة ومهتزة بتلوين مسطح ذي حواف واضحة، وقد تتجاوز بعض المساحات الخطوط. تُؤخذ الألوان من الصورة وتُدفع نحو السطوع والتشبع، مع تصادم لون دافئ وآخر بارد متكاملين ولمسة صغيرة من الأحمر الدافئ. في أعلى اليسار تظهر خاطرة مكتوبة باليد في ثلاثة أسطر، ويستقر المشهد إلى اليمين قرب الأسفل، وبينهما مساحة فارغة واسعة. يمتد شريط لوني شبكي عبر الحافة السفلية، وتستمد الخاطرة موضوعها من شيء أو فعل أو مكان محدد في الصورة، بنبرة متكاسلة ساخرة من الذات ومن دون عظة.",
+    "traits": [
+      "خط ماركر أسود عريض ومهتز",
+      "أشكال كبيرة مستديرة وساذجة",
+      "مساحات مسطحة بألوان متكاملة زاهية",
+      "خاطرة يدوية من ثلاثة أسطر",
+      "شريط شبكي ملون في الأسفل"
+    ],
+    "good": [
+      "صورة لشخص واحد بوضعية واضحة: جالس أو متكئ أو شارد",
+      "حيوان بوضعية يسهل تمييزها: قطة أو كلب أو طائر",
+      "غرض مألوف ذو شكل ومشهد واضحين: مظلة أو مشروب أو أريكة"
+    ],
+    "poor": [
+      "صور مزدحمة أو مشاهد يصعب فيها تمييز العنصر الرئيسي",
+      "صور تعتمد على تفاصيل دقيقة أو واقعية أو كتابة صغيرة مقروءة",
+      "طلب حكمة جادة أو تنسيق خطي رسمي أو رسم توضيحي واقعي"
+    ]
+  }
+}
